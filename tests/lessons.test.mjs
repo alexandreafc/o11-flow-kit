@@ -1569,7 +1569,7 @@ describe('share', () => {
     const body = BODY('charts', 'Two series drew one line', 'They shared a name', 'Name every series');
     const url = r.stdout.trimEnd().split('\n').pop();
     assert.equal(r.stdout, `Lesson: charts · A series needs a name\n\n${body}\n\n${url}\n`);
-    assert.ok(url.startsWith('https://github.com/OutSystemsExperts/o11-flow-kit/issues/new?title='));
+    assert.ok(url.startsWith('https://github.com/alexandreafc/o11-flow-kit/issues/new?title='));
   });
 
   test('the link decodes back to the same title and body', () => {
@@ -1910,10 +1910,10 @@ describe('share', () => {
   });
 
   describe('the repository', () => {
-    test('the default is OutSystemsExperts/o11-flow-kit', () => {
+    test('the default is alexandreafc/o11-flow-kit', () => {
       const out = json(run(proj(), ['share', 'L-007', '--json'], { env: { O11_FLOW_KIT_REPO: '' } }));
-      assert.equal(out.repo, 'OutSystemsExperts/o11-flow-kit');
-      assert.ok(out.url.startsWith('https://github.com/OutSystemsExperts/o11-flow-kit/issues/new?'));
+      assert.equal(out.repo, 'alexandreafc/o11-flow-kit');
+      assert.ok(out.url.startsWith('https://github.com/alexandreafc/o11-flow-kit/issues/new?'));
     });
 
     test('the environment variable O11_FLOW_KIT_REPO overrides the default', () => {

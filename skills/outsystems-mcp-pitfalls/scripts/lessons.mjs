@@ -96,7 +96,7 @@ const PLACEHOLDER_NOTE = /^Delete this example when you add your first entry\.?\
 const FIELD_NAMES = ['date', 'phase', 'area', 'title', 'symptom', 'cause', 'resolution', 'skill', 'scope', 'cost', 'evidence', 'slide'];
 const SHARED_FIELDS = ['area', 'title', 'symptom', 'cause', 'resolution'];
 
-const DEFAULT_REPO = 'OutSystemsExperts/o11-flow-kit';
+const DEFAULT_REPO = 'alexandreafc/o11-flow-kit';
 const MAX_LINK_LENGTH = 7000;
 const LOCK_WAIT_MS = 10_000;
 const LOCK_STALE_MS = 60_000;
