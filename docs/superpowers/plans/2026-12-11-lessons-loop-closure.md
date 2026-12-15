@@ -258,7 +258,7 @@ Fixed here so that every task reads the same thing.
   Expected: FAIL (`Unknown command "mark"`).
 
 - [ ] **Step 3: Create the fixture.** Run `git show b8f1db6:skills/outsystems-mcp-pitfalls/scripts/lessons.mjs`,
-  replace the string `'OutSystemsExperts/o11-flow-kit'` with `'owner/repository'`, save as
+  replace the string `'alexandreafc/o11-flow-kit'` with `'owner/repository'`, save as
   `tests/fixtures/lessons-previous.mjs`. Check: `node tools/origin.mjs` still names one owner.
 
 - [ ] **Step 4: Implement.** `supersedes` joins `FIELD_NAMES`; `normalizeLesson` (full) accepts a string or a list,
