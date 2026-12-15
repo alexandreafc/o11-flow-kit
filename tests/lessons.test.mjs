@@ -1892,7 +1892,7 @@ describe('share', () => {
     const r = run(p, ['share', 'L-007']);
     assert.equal(r.status, 0, r.stderr);
     assert.match(r.stdout, /^Lesson: charts · A series needs a name\n/);
-    assert.match(r.stdout, /https:\/\/github.com\/OutSystemsExperts\/o11-flow-kit\/issues\/new\?/);
+    assert.match(r.stdout, /https:\/\/github.com\/alexandreafc\/o11-flow-kit\/issues\/new\?/);
     assert.equal(read(p.logPath), `${before}\n### R-001 · ${day()} · L-007 · share · prepared\n`);
     assert.equal((read(p.logPath).match(/share · prepared/g) ?? []).length, 1);
     assert.equal(fs.existsSync(p.lock), false);
